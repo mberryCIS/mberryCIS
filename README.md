@@ -3,6 +3,8 @@ I'm majoring in Computer Information Science with a concentration in Cybersecuri
 
 # 💻 Tech Stack:
 
+![html5](https://www.readmecodegen.com/api/social-icon?name=html5&size=96) ![css3](https://www.readmecodegen.com/api/social-icon?name=css3&size=96) ![javascript](https://www.readmecodegen.com/api/social-icon?name=javascript&size=96) ![java](https://www.readmecodegen.com/api/social-icon?name=java&size=96) ![python](https://www.readmecodegen.com/api/social-icon?name=python&size=96)
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=mberryCIS&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=mberryCIS&theme=dark&hide_border=false)<br/>

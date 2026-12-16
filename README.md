@@ -1,5 +1,5 @@
 ## Hi, I'm Matthew <img src="https://iam-weijie.github.io/wave/hand-emoji.svg" alt="Animated Emoji" width="50" height="50"> 
-I'm majoring in Computer Information Science with a concentration in Cybersecurity & Digital Forensics I am currently a third year at my University and plan to graduate 2028.
+I'm majoring in Computer Information Science with a concentration in Cybersecurity & Digital Forensics I am currently a third year at my University and plan to graduate in 2029.
 
 # 💻 Tech Stack:
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)   ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) 
